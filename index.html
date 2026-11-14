@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thresholds MCI with Mathew: learning mild cognitive impairment, out loud</title>
+<meta name="description" content="Student-made videos and interviews that explain mild cognitive impairment (MCI) and the neuroscience of memory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5F7;--ink:#14232B;--mute:#4F636D;--line:#D3DDE3;--accent:#4A4FD6;--accent-h:#3A3EB8;--on-accent:#FFFFFF;--soft:#E3E8F7;--card:#FFFFFF;--hover:#C5D1D9;
+--head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.7 var(--body)}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0}
+header.top{border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:1rem;padding-bottom:1rem;flex-wrap:wrap;gap:.75rem}
+.logo{font:800 1.4rem var(--head);text-decoration:none;color:var(--ink)}
+nav a{font:500 1rem var(--head);color:var(--ink);text-decoration:none;margin-left:1.25rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:4.5rem 0 3.5rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;max-width:15ch;letter-spacing:-.02em}
+.hero p.lead{max-width:34rem;color:var(--mute);margin:1.25rem 0 2rem}
+.btn{display:inline-block;background:var(--accent);color:var(--on-accent);font:700 1rem var(--head);padding:.8rem 1.4rem;border-radius:999px;text-decoration:none}
+.btn:hover{background:var(--accent-h)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:.5rem}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+/* spectrum */
+.spectrum{margin-top:3.5rem}
+.track{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:4px}
+.track button{font:700 1rem var(--head);padding:1.1rem .75rem;border:0;cursor:pointer;color:var(--ink);background:var(--line);transition:background .2s,color .2s}
+.track button:first-child{border-radius:999px 0 0 999px}
+.track button:last-child{border-radius:0 999px 999px 0}
+.track button[aria-selected=true]{background:var(--accent);color:var(--on-accent)}
+.track button:not([aria-selected=true]):hover{background:var(--hover)}
+.spec-text{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.25rem 1.5rem;margin-top:1rem;min-height:7.5rem}
+.spec-text h3{font-size:1.2rem;margin-bottom:.4rem}
+.spec-text p{margin:0;color:var(--mute)}
+section.block{padding:4rem 0;border-top:1px solid var(--line)}
+section.block>.wrap>h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:.5rem}
+.sub{color:var(--mute);max-width:36rem;margin:0 0 2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
+.vid{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.frame{aspect-ratio:16/9;background:var(--soft);display:grid;place-items:center;color:var(--mute);font:500 .95rem var(--head);text-align:center;padding:1rem}
+.frame iframe{width:100%;height:100%;border:0}
+.vid .meta{padding:1rem 1.1rem 1.2rem}
+.vid h3{font-size:1.1rem;margin-bottom:.35rem}
+.vid p{margin:0;font-size:.98rem;color:var(--mute);line-height:1.55}
+.tag{display:inline-block;font:700 .8rem var(--head);background:var(--soft);color:var(--accent);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem 2.5rem}
+.facts h3{font-size:1.15rem;margin-bottom:.4rem}
+.facts p{margin:0;color:var(--mute);font-size:1.02rem}
+.about{display:grid;grid-template-columns:1fr;gap:1rem;max-width:40rem}
+.about h3{font-size:1.2rem;margin-top:1.25rem}
+.about p{margin:0}
+form.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+form.sub-form input{flex:1 1 240px;font:1rem var(--body);padding:.8rem 1rem;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:2rem 0 3rem;color:var(--mute);font-size:.95rem}
+footer p{max-width:42rem;margin:.3rem 0}
+@media(max-width:560px){nav a{margin:0 1rem 0 0}.btn.ghost{margin:.5rem 0 0}}
+nav a[aria-current=page]{color:var(--accent);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1A20;--ink:#E6EEF2;--mute:#9DB1BB;--line:#27363E;--accent:#8E93FF;--accent-h:#A5A9FF;--on-accent:#0F1A20;--soft:#222B4D;--card:#16252D;--hover:#33454E;color-scheme:dark;}}
+:root[data-theme="dark"]{--bg:#0F1A20;--ink:#E6EEF2;--mute:#9DB1BB;--line:#27363E;--accent:#8E93FF;--accent-h:#A5A9FF;--on-accent:#0F1A20;--soft:#222B4D;--card:#16252D;--hover:#33454E;color-scheme:dark;}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+[hidden]{display:none!important}
+.view>section.block:first-child{border-top:0}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" data-v="home">Thresholds MCI with Mathew</a>
+  <nav aria-label="Main"><a href="#home" data-v="home">Home</a><a href="#about" data-v="about">About</a><a href="#videos" data-v="videos">MCI Videos</a><a href="#contact" data-v="contact">Contact</a></nav>
+</div></header>
+<main>
+<div class="view" id="view-home" hidden>
+<div class="wrap">
+  <section class="hero">
+    <h1>Where normal aging ends and dementia hasn’t begun.</h1>
+    <p class="lead">Thresholds MCI with Mathew is a student-run channel about mild cognitive impairment (MCI): clear videos, honest interviews, and the neuroscience behind memory. Made by a future neurologist, for the students learning alongside.</p>
+    <a class="btn" href="#videos">Watch the latest</a><a class="btn ghost" href="#contact">Get new episodes</a>
+
+    <div class="spectrum" aria-label="Where MCI sits on the cognitive spectrum">
+      <div class="track" role="tablist">
+        <button role="tab" aria-selected="false" data-i="0">Normal aging</button>
+        <button role="tab" aria-selected="true" data-i="1">MCI</button>
+        <button role="tab" aria-selected="false" data-i="2">Dementia</button>
+      </div>
+      <div class="spec-text" role="tabpanel" aria-live="polite"><h3></h3><p></p></div>
+    </div>
+  </section>
+</div>
+</div>
+<div class="view" id="view-about" hidden>
+<section class="block" id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="about">
+    <p>My name is Mathew Roshan, and I’m a high school freshman. I was born in Kerala, India, and now live in California. I want to become a neurologist, and my focus is mild cognitive impairment (MCI).</p>
+    <p>That focus comes from watching relatives who were lively, funny, and energetic lose the ability to manage everyday life as their cognition declined. Seeing it up close pushed me to learn how neurodegenerative conditions work. I’m just starting out, and I’m eager to find research opportunities and build a strong scientific foundation so that one day I can help slow cognitive decline.</p>
+    <h3>Why this channel</h3>
+    <p>I started this YouTube channel, and my work at a local senior home, to share what I learn with other students who are curious about how MCI works. I also want to help people understand what cognitive decline does, so families facing it can support their loved ones better. And I’m recording my findings so I can build on them later in my journey.</p>
+    <h3>Mission</h3>
+    <p>To bridge medical knowledge and genuine human relationships: to inform the public about MCI and explore how social interaction and mental stimulation might help slow it. This channel is meant to be a resource for families going through it, and what I learn at the senior home is my starting point for helping my own community. I also hope to connect with others who share this interest and move MCI research forward.</p>
+    <h3>What to expect</h3>
+    <p>About one video a month on MCI: scientific breakdowns, key takeaways, interviews with experts, and what I’m learning from professors, professionals, and my own research. You’ll also get honest updates on my growth in the field. Being a high schooler here gives me a unique chance to see and learn firsthand.</p>
+  </div>
+</div></section>
+</div>
+<div class="view" id="view-videos" hidden>
+<section class="block" id="videos"><div class="wrap">
+  <h2>Latest videos</h2>
+  <p class="sub">Short explainers you can watch between classes.</p>
+  <div class="grid" id="video-grid"></div>
+</div></section>
+<section class="block" id="basics"><div class="wrap">
+  <h2>MCI in four points</h2>
+  <p class="sub">The short version. Each point becomes a video.</p>
+  <div class="facts">
+    <div><h3>What it is</h3><p>A noticeable decline in memory or thinking that is greater than expected for a person’s age, yet does not stop them from managing daily life independently.</p></div>
+    <div><h3>Not always a one-way road</h3><p>Some people with MCI stay stable, some improve, and some go on to develop dementia. Causes and outcomes vary widely.</p></div>
+    <div><h3>How it’s assessed</h3><p>Clinicians combine history, cognitive screening tools such as the MoCA, an exam, and tests to look for treatable contributors.</p></div>
+    <div><h3>Why it matters</h3><p>Spotting it early opens the door to managing risk factors like blood pressure, sleep, hearing, and activity, and to planning ahead.</p></div>
+  </div>
+</div></section>
+<section class="block" id="interviews"><div class="wrap">
+  <h2>Interviews</h2>
+  <p class="sub">Conversations with clinicians, researchers, caregivers, and students. First guests are coming soon.</p>
+  <div class="grid" id="interview-grid"></div>
+</div></section>
+</div>
+<div class="view" id="view-contact" hidden>
+<section class="block" id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="sub">Questions, corrections, or want to be interviewed? Email me, or sign up to hear about new videos.</p>
+  <div class="about">
+    <p>Email: <a href="mailto:mathewroshan047@gmail.com">mathewroshan047@gmail.com</a></p>
+    <p><strong>Get new episodes by email</strong></p>
+    <form class="sub-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks!'">
+      <input type="email" required placeholder="you@school.edu" aria-label="Email address">
+      <button class="btn" type="submit" style="border:0;cursor:pointer">Subscribe</button>
+    </form>
+  </div>
+</div></section>
+</div>
+</main>
+<footer><div class="wrap">
+  <p>Thresholds MCI with Mathew is for education only. It is not medical advice and does not replace care from a licensed clinician.</p>
+  <p>© 2026 Thresholds MCI with Mathew</p>
+</div></footer>
+<script>
+// ---- EDIT HERE: add your content ----
+// For each video, paste the YouTube ID (the part after v= in the link).
+const VIDEOS = [
+  {id:"", tag:"Basics", title:"What is MCI?", text:"A plain-language definition, with examples."},
+  {id:"", tag:"Brain", title:"Memory networks and MCI", text:"The brain regions involved and what changes."},
+  {id:"", tag:"Clinic", title:"How MCI is diagnosed", text:"Screening tools and what clinicians look for."}
+];
+const INTERVIEWS = [
+  {id:"", tag:"Interview", title:"Guest interview: coming soon", text:"A neurologist on seeing MCI in clinic."},
+  {id:"", tag:"Interview", title:"Guest interview: coming soon", text:"A caregiver’s story."}
+];
+// --------------------------------------
+const STAGES = [
+  ["Normal aging","Occasional slips, like misplacing keys or a word on the tip of the tongue, are common. Thinking stays sharp enough that daily life is unaffected."],
+  ["Mild cognitive impairment","Memory or thinking changes are noticeable to the person or those close to them, and show up on testing, but independence in daily activities is preserved."],
+  ["Dementia","Cognitive decline is significant enough to interfere with independence in everyday activities such as managing finances, medications, or work."]
+];
+function card(v){
+  const media = v.id
+    ? `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}" title="${v.title}" loading="lazy" allowfullscreen></iframe>`
+    : `Video goes here`;
+  return `<article class="vid"><div class="frame">${media}</div><div class="meta"><span class="tag">${v.tag}</span><h3>${v.title}</h3><p>${v.text}</p></div></article>`;
+}
+const vg=document.getElementById("video-grid"); if(vg) vg.innerHTML = VIDEOS.map(card).join("");
+const ig=document.getElementById("interview-grid"); if(ig) ig.innerHTML = INTERVIEWS.map(card).join("");
+const tabs=[...document.querySelectorAll(".track button")], box=document.querySelector(".spec-text");
+function show(i){tabs.forEach((t,n)=>t.setAttribute("aria-selected",n==i));
+  box.querySelector("h3").textContent=STAGES[i][0];box.querySelector("p").textContent=STAGES[i][1];}
+if(box){tabs.forEach(t=>t.addEventListener("click",()=>show(+t.dataset.i)));
+show(1);}
+
+const VIEWS=["home","about","videos","contact"];
+function route(){
+  let v=location.hash.replace("#","");
+  if(!VIEWS.includes(v)) v="home";
+  VIEWS.forEach(n=>{document.getElementById("view-"+n).hidden=(n!==v);});
+  document.querySelectorAll("nav a").forEach(a=>{
+    if(a.dataset.v===v) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");});
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+route();
+</script>
+</body>
+</html>
